@@ -1,0 +1,11 @@
+# Lessons learned
+
+| What happened | Cause | Fix / what I learned |
+|---|---|---|
+| Restriction settings were not where expected | I was under Computer Configuration | These settings are under User Configuration |
+| Almost changed permissions on the wrong folder | Selected `C:\Shares` instead of `Staff` | Check the object name before clicking OK |
+| H: stayed listed but showed "no permission" | The mapping remained after group removal | Check group membership, not just the drive letter |
+| Host drive filled up | Virtual machines and snapshots use a lot of space | Delete old snapshots with Snapshot Manager |
+| "Permission denied" reading my netplan file | File was set to mode 600 and owned by root | Use `sudo cat` |
+| No paste in the Linux console | The text console has no clipboard | Manage the server over SSH |
+| `dcdiag` reports a DFS Replication database error | Not yet known | **Open.** SYSVOL and NETLOGON are still shared; a single DC has no replication partner |
