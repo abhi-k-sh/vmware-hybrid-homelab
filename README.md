@@ -1,6 +1,6 @@
 # Windows Server and Linux Home Lab
 
-A small company network built on VMware Workstation Pro to practise system administration: Active Directory, DNS, DHCP, Group Policy, file shares, PowerShell, backup and recovery, patching, Linux and helpdesk troubleshooting.
+A small company network built on VMware Workstation Pro to practise system administration: Active Directory, DNS, DHCP, Group Policy, file shares, PowerShell, backup and recovery, patching, Linux, helpdesk troubleshooting and Microsoft 365.
 
 > This is a learning lab, not a production design. All names and addresses are lab-only.
 
@@ -33,6 +33,7 @@ Domain: `homelab.internal` (NetBIOS `HOMELAB`). VM details: [inventory/vm-invent
 | 6 | Account lockout, health checks, services, updates | [Monitoring and updates](docs/06-monitoring-and-updates.md) |
 | 7 | Ubuntu Server, static IP, sudo, SSH | [Linux server](docs/07-linux-server.md) |
 | 8 | Five troubleshooting tickets | [Helpdesk tickets](docs/08-helpdesk-tickets.md) |
+| 9 | Microsoft 365 users, licences, group, shared mailbox | [Microsoft 365](docs/09-microsoft-365.md) |
 
 Problems I hit and what I learned: [docs/lessons-learned.md](docs/lessons-learned.md).
 
