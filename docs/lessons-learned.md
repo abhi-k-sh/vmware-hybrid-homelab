@@ -8,6 +8,9 @@
 | Host drive filled up | Virtual machines and snapshots use a lot of space | Delete old snapshots with Snapshot Manager |
 | "Permission denied" reading my netplan file | File was set to mode 600 and owned by root | Use `sudo cat` |
 | No paste in the Linux console | The text console has no clipboard | Manage the server over SSH |
-| `dcdiag` reports a DFS Replication database error | Not yet known | **Open.** SYSVOL and NETLOGON are still shared; a single DC has no replication partner |
+| `dcdiag` reports a DFS Replication database error | Not yet known | **Open.** Later log entries were informational. SYSVOL and NETLOGON are still shared; a single DC has no replication partner |
 | An Intune policy never reached the PC | The group was excluded, not included | Check assignments first, then sync |
 | A setting was about to be deployed as Disabled | I had not switched it on | Read the review page before creating |
+| `Start-ADSyncSyncCycle` was not recognised | The ADSync module was not loaded in that window | Import the module by its full path |
+| Entra ID showed an old job title | The correction was probably not saved before the sync | Apply, sync, then refresh |
+| A new top-level OU would have synced | The domain root was still selected | Include only the OU that should sync |
