@@ -1,6 +1,6 @@
 # Windows Server and Linux Home Lab
 
-A small company network built on VMware Workstation Pro to practise system administration: Active Directory, DNS, DHCP, Group Policy, file shares, PowerShell, backup and recovery, patching, Linux, helpdesk troubleshooting and Microsoft 365.
+A small company network built on VMware Workstation Pro to practise system administration: Active Directory, DNS, DHCP, Group Policy, file shares, PowerShell, backup and recovery, patching, Linux, helpdesk troubleshooting, Microsoft 365, Entra ID and Intune.
 
 > This is a learning lab, not a production design. All names and addresses are lab-only.
 
@@ -19,6 +19,8 @@ flowchart TB
     Net --- UB
 ```
 
+Cloud side: a Microsoft 365 trial tenant with `WIN11-01`, a Windows 11 VM on NAT that is Entra joined and managed by Intune. It is not joined to the local domain.
+
 Domain: `homelab.internal` (NetBIOS `HOMELAB`). VM details: [inventory/vm-inventory.md](inventory/vm-inventory.md).
 
 ## What I did
@@ -34,6 +36,8 @@ Domain: `homelab.internal` (NetBIOS `HOMELAB`). VM details: [inventory/vm-invent
 | 7 | Ubuntu Server, static IP, sudo, SSH | [Linux server](docs/07-linux-server.md) |
 | 8 | Five troubleshooting tickets | [Helpdesk tickets](docs/08-helpdesk-tickets.md) |
 | 9 | Microsoft 365 users, licences, group, shared mailbox | [Microsoft 365](docs/09-microsoft-365.md) |
+| 10 | Password reset, MFA, admin roles, sign-in logs | [Microsoft Entra ID](docs/10-entra-id.md) |
+| 11 | Windows 11 enrolment, compliance, policy, app deployment | [Microsoft Intune](docs/11-intune.md) |
 
 Problems I hit and what I learned: [docs/lessons-learned.md](docs/lessons-learned.md).
 
