@@ -1,6 +1,6 @@
 # Windows Server and Linux Home Lab
 
-A small company network built on VMware Workstation Pro to practise system administration: Active Directory, DNS, DHCP, Group Policy, file shares, PowerShell, backup and recovery, patching, Linux, helpdesk troubleshooting, Microsoft 365, Entra ID and Intune.
+A small company network built on VMware Workstation Pro to practise system administration: Active Directory, DNS, DHCP, Group Policy, file shares, PowerShell, backup and recovery, patching, Linux, helpdesk troubleshooting, Microsoft 365, Entra ID, Intune and hybrid identity sync.
 
 > This is a learning lab, not a production design. All names and addresses are lab-only.
 
@@ -19,7 +19,7 @@ flowchart TB
     Net --- UB
 ```
 
-Cloud side: a Microsoft 365 trial tenant with `WIN11-01`, a Windows 11 VM on NAT that is Entra joined and managed by Intune. It is not joined to the local domain.
+Cloud side: a Microsoft 365 trial tenant with `WIN11-01`, a Windows 11 VM on NAT that is Entra joined and managed by Intune. It is not joined to the local domain. `DC01` also has a NAT adapter and syncs one OU to Entra ID with Entra Connect Sync.
 
 Domain: `homelab.internal` (NetBIOS `HOMELAB`). VM details: [inventory/vm-inventory.md](inventory/vm-inventory.md).
 
@@ -38,6 +38,7 @@ Domain: `homelab.internal` (NetBIOS `HOMELAB`). VM details: [inventory/vm-invent
 | 9 | Microsoft 365 users, licences, group, shared mailbox | [Microsoft 365](docs/09-microsoft-365.md) |
 | 10 | Password reset, MFA, admin roles, sign-in logs | [Microsoft Entra ID](docs/10-entra-id.md) |
 | 11 | Windows 11 enrolment, compliance, policy, app deployment | [Microsoft Intune](docs/11-intune.md) |
+| 12 | Entra Connect Sync, password hash sync, OU filtering | [Hybrid identity sync](docs/12-hybrid-sync.md) |
 
 Problems I hit and what I learned: [docs/lessons-learned.md](docs/lessons-learned.md).
 
@@ -47,7 +48,7 @@ Problems I hit and what I learned: [docs/lessons-learned.md](docs/lessons-learne
 
 ## Security habits used
 
-- Lab network is host-only; NAT was added only temporarily for activation and updates.
+- The lab network is host-only. `DC01` has a second, NAT adapter so it can sync with Entra ID.
 - No passwords are stored in this repository.
 - Made-up user names only.
 - Admin rights given through groups.
