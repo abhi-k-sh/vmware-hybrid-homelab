@@ -9,3 +9,5 @@
 | "Permission denied" reading my netplan file | File was set to mode 600 and owned by root | Use `sudo cat` |
 | No paste in the Linux console | The text console has no clipboard | Manage the server over SSH |
 | `dcdiag` reports a DFS Replication database error | Not yet known | **Open.** SYSVOL and NETLOGON are still shared; a single DC has no replication partner |
+| An Intune policy never reached the PC | The group was excluded, not included | Check assignments first, then sync |
+| A setting was about to be deployed as Disabled | I had not switched it on | Read the review page before creating |
