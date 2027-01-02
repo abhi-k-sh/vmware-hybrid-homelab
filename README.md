@@ -42,12 +42,15 @@ Domain: `homelab.internal` (NetBIOS `HOMELAB`). VM details: [inventory/vm-invent
 | 11 | Windows 11 enrolment, compliance, policy, app deployment | [Microsoft Intune](docs/11-intune.md) |
 | 12 | Entra Connect Sync, password hash sync, OU filtering | [Hybrid identity sync](docs/12-hybrid-sync.md) |
 | 13 | Budget, VNet, NSG, VM, RBAC, storage, clean up | [Azure basics](docs/13-azure.md) |
+| 14 | Finding users, CSV reports, account tasks, health check | [PowerShell](docs/14-powershell.md) |
 
 Problems I hit and what I learned: [docs/lessons-learned.md](docs/lessons-learned.md).
 
-## Script
+## Scripts
 
 [New-LabUsers.ps1](Scripts/New-LabUsers.ps1) creates users and group memberships from a CSV file.
+
+[health-check.ps1](Scripts/health-check.ps1) reports services, disk space and locked-out accounts on `DC01`.
 
 ## Security habits used
 
