@@ -17,3 +17,5 @@
 | The Azure subscriptions list was empty | I had signed in to the portal before finishing the free sign-up | Finish sign-up, then check Subscriptions |
 | A screenshot showed the subscription ID | It was in the browser address bar | Check the whole picture, not only the page |
 | Two accounts showed the same name, Asha Nair | Display names can repeat | Check `SamAccountName` before changing an account |
+| A new file in a team folder belonged to the user's own group | A folder's group is not inherited by default | Set setgid with `chmod 2770` |
+| SSH showed `disabled` while running | It is started by `ssh.socket` | Check `Active` and `TriggeredBy`, not only `enabled` |
