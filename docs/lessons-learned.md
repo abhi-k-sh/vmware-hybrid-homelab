@@ -14,3 +14,5 @@
 | `Start-ADSyncSyncCycle` was not recognised | The ADSync module was not loaded in that window | Import the module by its full path |
 | Entra ID showed an old job title | The correction was probably not saved before the sync | Apply, sync, then refresh |
 | A new top-level OU would have synced | The domain root was still selected | Include only the OU that should sync |
+| The Azure subscriptions list was empty | I had signed in to the portal before finishing the free sign-up | Finish sign-up, then check Subscriptions |
+| A screenshot showed the subscription ID | It was in the browser address bar | Check the whole picture, not only the page |
