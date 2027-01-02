@@ -16,3 +16,4 @@
 | A new top-level OU would have synced | The domain root was still selected | Include only the OU that should sync |
 | The Azure subscriptions list was empty | I had signed in to the portal before finishing the free sign-up | Finish sign-up, then check Subscriptions |
 | A screenshot showed the subscription ID | It was in the browser address bar | Check the whole picture, not only the page |
+| Two accounts showed the same name, Asha Nair | Display names can repeat | Check `SamAccountName` before changing an account |
